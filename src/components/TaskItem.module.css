@@ -1,0 +1,253 @@
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 14px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.12s ease;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.completedItem {
+  background-color: var(--surface);
+}
+
+.checkbox {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 5px;
+  background-color: transparent;
+  color: var(--accent-text);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.checkbox:hover {
+  border-color: var(--accent);
+}
+
+.checkbox:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.checked {
+  border-color: var(--success);
+  background-color: var(--success);
+  color: #ffffff;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 450;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+.completedTitle {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+}
+
+.priority {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.priority_high {
+  background-color: var(--danger-bg);
+  color: var(--danger);
+}
+
+.priority_medium {
+  background-color: var(--warn-bg);
+  color: var(--warn);
+}
+
+.priority_low {
+  background-color: var(--surface-subtle);
+  color: var(--text-muted);
+}
+
+.category {
+  padding: 1px 7px;
+  border-radius: 4px;
+  background-color: var(--surface-subtle);
+  color: var(--text-muted);
+  font-size: 0.74rem;
+}
+
+.dueDate {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.dueToday {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.overdue {
+  color: var(--danger);
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.iconButton {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.iconButton:hover {
+  background-color: var(--surface-subtle);
+  color: var(--text);
+}
+
+.iconButton:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.deleteButton:hover {
+  background-color: var(--danger-bg);
+  color: var(--danger);
+}
+
+.editForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.editInput {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  background-color: var(--bg);
+  font-size: 0.94rem;
+}
+
+.editInput:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.inputError {
+  border-color: var(--danger);
+}
+
+.errorText {
+  margin: -4px 0 0;
+  font-size: 0.8rem;
+  color: var(--danger);
+}
+
+.editFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.editFields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.smallSelect,
+.smallDate {
+  padding: 5px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--surface);
+  font-size: 0.82rem;
+}
+
+.editActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cancelButton,
+.saveButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.cancelButton {
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text-muted);
+}
+
+.cancelButton:hover {
+  background-color: var(--surface-subtle);
+  color: var(--text);
+}
+
+.saveButton {
+  border: 1px solid transparent;
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.saveButton:hover {
+  background-color: var(--accent-hover);
+}

@@ -1,0 +1,39 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.box {
+  max-width: 400px;
+  width: 100%;
+  padding: 24px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.heading {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.message {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 7px;
+  background-color: var(--accent);
+  color: var(--accent-text);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
